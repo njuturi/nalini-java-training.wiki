@@ -18,3 +18,4 @@ O/P:0.42857142857142855
 
 ```
 
+[Java-Implementation](https://github.com/njuturi/nalini-java-training/blob/master/chamber2/src/com/github/njuturi/stringmetrics/JaccardSimilarityCoefficient.java)
