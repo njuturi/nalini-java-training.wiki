@@ -8,6 +8,6 @@ If s is "test" and t is "tent", then Levenshtein Distance(s,t) = 1, because one 
 
 
 
-[Reference](http://people.cs.pitt.edu/~kirk/cs1501/Pruhs/Fall2006/Assignments/editdistance/Levenshtein%20Distance.htm)
+[Reference](https://www.youtube.com/watch?v=We3YDTzNXEk)
 
 [Java_Implementation](https://github.com/njuturi/nalini-java-training/blob/master/chamber2/src/com/github/njuturi/stringmetrics/LavenshteinDistance.java)
