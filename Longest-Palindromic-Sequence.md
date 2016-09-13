@@ -14,4 +14,6 @@ length :6
 
 ```
 
+[Reference](https://www.youtube.com/watch?v=_nCsPn7_OgI&spfreload=10)
+
 [Java-Implementation](https://github.com/njuturi/nalini-java-training/blob/master/chamber2/src/com/github/njuturi/stringmetrics/LongestPalindromicSequence.java)
