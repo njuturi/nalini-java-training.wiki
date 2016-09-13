@@ -16,5 +16,7 @@ This is nothing but the longest common string of given two strings.
 
 ```
 
+[Reference](https://www.youtube.com/watch?v=BysNXJHzCEs&spfreload=10)
+
 
 [Java-Implementation](https://github.com/njuturi/nalini-java-training/blob/master/chamber2/src/com/github/njuturi/stringmetrics/LongestCommonSubString.java)
